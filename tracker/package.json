@@ -1,0 +1,11 @@
+{
+    "name": "collab-staging-tracker",
+    "version": "1.0.0",
+    "main": "track.js",
+    "dependencies": {
+        "chokidar": "^3.5.3",
+        "socket.io-client": "^4.7.2",
+        "ignore": "^5.2.4",
+        "yargs": "^17.7.2"
+    }
+}
